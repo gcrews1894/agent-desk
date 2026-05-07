@@ -1,0 +1,3 @@
+-- Seed runs after migrations on `supabase db reset`. Profile rows are created
+-- by the on_auth_user_created trigger, so no static seed data is needed for MVP.
+-- Add demo agents/tasks here once the schema is stable.
